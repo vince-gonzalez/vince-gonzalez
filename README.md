@@ -36,11 +36,11 @@ the theorem needed it.
 | [mmforge](https://github.com/vince-gonzalez/mmforge) | avoidable axiom dependencies in Metamath databases |
 | [loadbearing](https://github.com/vince-gonzalez/loadbearing) | what a claim asserts, against what its derivation used |
 
-Eight changes merged into [metamath/set.mm](https://github.com/metamath/set.mm)
+Nine changes merged into [metamath/set.mm](https://github.com/metamath/set.mm)
 so far, each removing a dependence on the axiom of choice from a theorem whose
 own hypotheses already ruled it out: `difelsiga`, `fnrndomnum`, `madefi`,
-`disjinfi`, `sigaclci`, `omeiunle`, `fimact`, and the `fnct`/`dmct`/`ffsrn`
-family. In one of them the entire cause was statement order. Two more are open.
+`disjinfi`, `sigaclci`, `omeiunle`, `fimact`, the `fnct`/`dmct`/`ffsrn`
+family, and the pair `subsaliuncl` and `smflimlem6`. In one of them the entire cause was statement order. One more is open.
 
 I do not total those. Where two repairs feed the same subtree each reads near
 zero alone, and the subtree only leaves the cone when the last of them goes.
@@ -117,5 +117,5 @@ ORCID [0009-0005-3640-014X](https://orcid.org/0009-0005-3640-014X) ·
 [f-keys.com](https://f-keys.com) · vincegonzalez@me.com
 
 This account is a rename, not a beginning: the work lived under
-`zengineco` from 2024 until August 2026, and the transferred repositories
+`zengineco` from August 2025 until August 2026, and the transferred repositories
 redirect here.
