@@ -23,7 +23,7 @@ measured. Published records get cited without anyone confirming what is in
 them.
 
 I build the instruments that check, and then I go and use them. Below is most
-of it. 66 deposited works, 35 packages, and a handful of sites that are up.
+of it. 66 deposited works, 33 packages, and a handful of sites that are up.
 
 ## Formal mathematics
 
@@ -33,7 +33,6 @@ the theorem needed it.
 | | |
 |---|---|
 | [gonzalgo](https://github.com/vince-gonzalez/gonzalgo) | axiom provenance for Lean 4 and Metamath |
-| [mmforge](https://github.com/vince-gonzalez/mmforge) | avoidable axiom dependencies in Metamath databases |
 | [loadbearing](https://github.com/vince-gonzalez/loadbearing) | what a claim asserts, against what its derivation used |
 
 Nine changes merged into [metamath/set.mm](https://github.com/metamath/set.mm)
@@ -75,7 +74,6 @@ machine-generated evidence in a proceeding without pretending a model is a
 witness.
 
 [modulign.org](https://modulign.org) · [epistemend.org](https://epistemend.org) ·
-[apriori](https://github.com/vince-gonzalez/apriori) ·
 [authorecon](https://pypi.org/project/authorecon/)
 
 ## Food, and where it comes from
@@ -105,7 +103,7 @@ witness.
 
 ## Packages
 
-16 on PyPI: `gonzalgo` · `mmforge` · `loadbearing` · `certivl` · `ishihara` · `authorecon` · `remapwrap` · `keyj` · `axsent` · `legible` · `openapi-drift` · `changewatch` · `moonbeam-miner` · `plumhud` · `saydo` · `opticquiz-cvd`.
+14 on PyPI: `gonzalgo` · `loadbearing` · `certivl` · `ishihara` · `authorecon` · `remapwrap` · `keyj` · `axsent` · `legible` · `openapi-drift` · `changewatch` · `moonbeam-miner` · `plumhud` · `opticquiz-cvd`.
 
 19 on npm: `@f-keys/tip-widget` · `achromatopsia` · `colorblind-mcp` · `cvdplate` · `cvdsafe` · `cvdsafe-mcp` · `cvdsim` · `deutan` · `dichromacy` · `dogefundme` · `keyjockey` · `logmar` · `opticquiz-cvd` · `opticquiz-cvd-mcp` · `opticquiz-eye` · `protanopia` · `safepalette` · `trichromacy` · `tritanopia`.
 
